@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JexAssessment.Api/JexAssessment.Api.csproj" />
+    <Project Path="src/JexAssessment.Application/JexAssessment.Application.csproj" />
+    <Project Path="src/JexAssessment.Domain/JexAssessment.Domain.csproj" />
+    <Project Path="src/JexAssessment.Infrastructure/JexAssessment.Infrastructure.csproj" />
+  </Folder>
+</Solution>
